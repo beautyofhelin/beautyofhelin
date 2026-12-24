@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Helin
 
-<!--
-**beautyofhelin/beautyofhelin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I spend my days in crypto. Here I share projects that make it easier to see and understand.
 
-Here are some ideas to get you started:
+### Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Solana Quantum Map](https://beautyofhelin.github.io/solana-quantum-map/): a star map of Solana's proposed changes. Every star is a real proposal.
+- [NarrativeLab](https://github.com/beautyofhelin/NarrativeLab): a project about crypto narratives. A new version is on the way.
+
+More projects are coming, mostly about crypto, with some technology, nature and space.
+
+### Support
+
+If you find something useful here, you can support it on Solana:
+
+`MfyJcDhWskpuVrJspTxcodH5EWkie1tqjCgZ3gTaQo9`
+
+Questions or ideas: beautyofhelin@gmail.com
