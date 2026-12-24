@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-Crypto is confusing. Click around until it isn't.
+I make crypto make sense.
 </p>
 
 ## Featured
