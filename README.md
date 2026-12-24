@@ -7,7 +7,8 @@
 </p>
 
 <p align="center">
-I make crypto make sense.
+I make crypto make sense.<br>
+<sub>Solana: <code>MfyJcDhWskpuVrJspTxcodH5EWkie1tqjCgZ3gTaQo9</code></sub>
 </p>
 
 ## Featured
