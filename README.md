@@ -28,40 +28,45 @@ Every proposal to change Solana is a star. Tap one to see what it's about.<br>
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://beautyofhelin.github.io/xrpl-fuse/"><img src="assets/cards/xrpl-fuse.png" alt="XRPL 14-Day Fuse: live XRP Ledger amendment voting with the majority threshold and the fixCleanup3_5_0 countdown" width="100%"></a><br>
+      <a href="https://beautyofhelin.github.io/xrpl-fuse/"><b>XRPL 14-Day Fuse</b></a><br>
+      Live XRP Ledger amendment voting, 14-day activation countdowns, and a validator flip simulator.<br>
+      <a href="https://beautyofhelin.github.io/xrpl-fuse/">Open it live →</a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/brrr/"><img src="assets/cards/brrr.png" alt="BRRR: a glowing press printing USDC and USDT, a portal on the left and a burning furnace on the right" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/brrr/"><b>BRRR</b></a><br>
       Watch USDC and USDT get printed, burned and moved between chains on Ethereum, live in 3D.<br>
       <a href="https://beautyofhelin.github.io/brrr/">Open it live →</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/zec-xray/"><img src="assets/cards/zec-xray.png" alt="ZEC X-Ray: a transparent Zcash payment lit up next to a shielded one that is mostly static" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/zec-xray/"><b>ZEC X-Ray</b></a><br>
       X-ray a real Zcash transaction and see, byte by byte, what a stranger can read and what stays sealed.<br>
       <a href="https://beautyofhelin.github.io/zec-xray/">Open it live →</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/solana-receipts/"><img src="assets/cards/solana-receipts.png" alt="Solana Receipts: slot time, token account deposit and vote share, 24 December 2025 against 24 December 2026" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/solana-receipts/"><b>Solana Receipts</b></a><br>
       The same day on Solana, one year apart. Measured from the chain and printed as a receipt.<br>
       <a href="https://beautyofhelin.github.io/solana-receipts/">Open it live →</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/NarrativeLab/"><img src="assets/cards/narrativelab.png" alt="NarrativeLab front page: each narrative drawn as a shape that swells and thins with its readership" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/NarrativeLab/"><b>NarrativeLab</b></a><br>
       How long does a narrative live? It works that out from how many people read a story's Wikipedia article.<br>
       <a href="https://beautyofhelin.github.io/NarrativeLab/">Open it live →</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/bitcoin-overflow/"><img src="assets/cards/bitcoin-overflow.png" alt="Block 981,459 with ML-DSA-44 signatures spilling into more blocks" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/bitcoin-overflow/"><b>Bitcoin Overflow</b></a><br>
       Take a real Bitcoin block, swap the signatures for post-quantum ones, and watch it spill.<br>
       <a href="https://beautyofhelin.github.io/bitcoin-overflow/">Open it live →</a>
     </td>
-    <td width="50%"></td>
   </tr>
 </table>
 
