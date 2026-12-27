@@ -27,10 +27,10 @@ Every proposal to change Solana is a star. Tap one to see what it's about.<br>
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://beautyofhelin.github.io/wallet-world/?v=1"><img src="assets/cards/wallet-world.png" alt="Wallet World: Helin's Harbor, a public Solana wallet turned into an isometric island city" width="100%"></a><br>
-      <a href="https://beautyofhelin.github.io/wallet-world/?v=1"><b>Wallet World</b></a><br>
+      <a href="https://beautyofhelin.github.io/wallet-world/?v=2"><img src="assets/cards/wallet-world.png" alt="Wallet World: Helin's Harbor, a public Solana wallet turned into an isometric island city" width="100%"></a><br>
+      <a href="https://beautyofhelin.github.io/wallet-world/?v=2"><b>Wallet World</b></a><br>
       Paste any public Solana address and it turns into a living island city. Explore famous cities, collect supply boats and start a City vs City battle.<br>
-      <a href="https://beautyofhelin.github.io/wallet-world/?v=1">Open it live →</a>
+      <a href="https://beautyofhelin.github.io/wallet-world/?v=2">Open it live →</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/percolator-watch/"><img src="assets/cards/percolator-watch.png" alt="Percolator Watch: live round 17 vault balance, burned upgrade keys and certified hash checks" width="100%"></a><br>
