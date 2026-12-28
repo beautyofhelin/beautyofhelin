@@ -27,7 +27,7 @@ Every proposal to change Solana is a star. Tap one to see what it's about.<br>
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://beautyofhelin.github.io/solana-trade-replay/"><img src="assets/cards/solana-trade-replay.png" alt="Solana Trade Replay: 34 real WIF swaps replayed on a cinema chart with the on-chain tape, top-10 holders and insider radar" width="100%"></a><br>
+      <a href="https://beautyofhelin.github.io/solana-trade-replay/"><img src="assets/cards/solana-trade-replay.png" alt="Solana Trade Replay: live WIF swaps replayed on a cinema chart with the on-chain tape, top-10 holders and insider radar" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/solana-trade-replay/"><b>Solana Trade Replay</b></a><br>
       Paste any Solana token address and watch its real recent swaps play back like a live tape, with the top-10 holders and RugCheck insider clusters.<br>
       <a href="https://beautyofhelin.github.io/solana-trade-replay/">Open it live →</a>
@@ -41,10 +41,10 @@ Every proposal to change Solana is a star. Tap one to see what it's about.<br>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://beautyofhelin.github.io/wallet-world/?v=2"><img src="assets/cards/wallet-world.png" alt="Wallet World: Helin's Harbor, a public Solana wallet turned into an isometric island city" width="100%"></a><br>
-      <a href="https://beautyofhelin.github.io/wallet-world/?v=2"><b>Wallet World</b></a><br>
-      Paste any public Solana address and it turns into a living island city. Explore famous cities, collect supply boats and start a City vs City battle.<br>
-      <a href="https://beautyofhelin.github.io/wallet-world/?v=2">Open it live →</a>
+      <a href="https://beautyofhelin.github.io/wallet-world/"><img src="assets/cards/wallet-world.png" alt="Wallet World: a 3D naval battle on bright water, with ships, an island fort and the stage HUD" width="100%"></a><br>
+      <a href="https://beautyofhelin.github.io/wallet-world/"><b>Wallet World</b></a><br>
+      A 3D naval battle game built around 12 live-verified Solana whale wallets. Sail through the campaign and fight whale flagships, right in the browser.<br>
+      <a href="https://beautyofhelin.github.io/wallet-world/">Open it live →</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/percolator-watch/"><img src="assets/cards/percolator-watch.png" alt="Percolator Watch: live round 17 vault balance, burned upgrade keys and certified hash checks" width="100%"></a><br>
