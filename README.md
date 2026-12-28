@@ -27,7 +27,7 @@ Every proposal to change Solana is a star. Tap one to see what it's about.<br>
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://beautyofhelin.github.io/help-world-map/"><img src="assets/cards/help-world-map.png" alt="Help Somebody World Map: a world map of 168 countries shaded by how a child's first portfolio compares with local income, beside the Turkey panel and growth curve" width="100%"></a><br>
+      <a href="https://beautyofhelin.github.io/help-world-map/"><img src="assets/cards/help-world-map.png" alt="Help Somebody World Map: a world map of 168 countries shaded by how a child's first portfolio compares with local income, beside the Global Average panel and growth curve" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/help-world-map/"><b>Help Somebody World Map</b></a><br>
       Pick a country on the world map and see what a small gift for a child could grow into by age 18 or 25, next to that country's real income per person. A live panel shows the $HELP token on Solana.<br>
       <a href="https://beautyofhelin.github.io/help-world-map/">Open it live →</a>
