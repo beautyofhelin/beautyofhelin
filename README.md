@@ -27,44 +27,44 @@ Every proposal to change Solana is a star. Tap one to see what it's about.<br>
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://beautyofhelin.github.io/bitcoin-time-machine/"><img src="assets/cards/bitcoin-time-machine.png" alt="Bitcoin Time Machine: Block #499,774 from December 17, 2017 with its decoded coinbase message, BTC price then and now, and a block anatomy treemap" width="100%"></a><br>
+      <a href="https://beautyofhelin.github.io/bitcoin-time-machine/"><b>Bitcoin Time Machine</b></a><br>
+      Pick your birthday or any date since January 3, 2009. See the real Bitcoin block mined that day, its hidden coinbase message, and what $100 of BTC back then is worth today.<br>
+      <a href="https://beautyofhelin.github.io/bitcoin-time-machine/">Open it live →</a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/wallet-world/?v=2"><img src="assets/cards/wallet-world.png" alt="Wallet World: Helin's Harbor, a public Solana wallet turned into an isometric island city" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/wallet-world/?v=2"><b>Wallet World</b></a><br>
       Paste any public Solana address and it turns into a living island city. Explore famous cities, collect supply boats and start a City vs City battle.<br>
       <a href="https://beautyofhelin.github.io/wallet-world/?v=2">Open it live →</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/percolator-watch/"><img src="assets/cards/percolator-watch.png" alt="Percolator Watch: live round 17 vault balance, burned upgrade keys and certified hash checks" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/percolator-watch/"><b>Percolator Watch</b></a><br>
       A live, read-only look at Percolator bounty round 17: the USDC vault, the burned upgrade keys, the prize accounts, and what the Lean proofs cover and assume.<br>
       <a href="https://beautyofhelin.github.io/percolator-watch/">Open it live →</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/crypto-graveyard/"><img src="assets/cards/crypto-graveyard.png" alt="Crypto Graveyard: an open archive of dead crypto projects, with headstones for Terra, FTX, OneCoin and Genesis" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/crypto-graveyard/"><b>Crypto Graveyard</b></a><br>
       An open archive of 40 crypto projects that collapsed, went bankrupt or were abandoned, each headstone linked to its sources.<br>
       <a href="https://beautyofhelin.github.io/crypto-graveyard/">Open it live →</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/rug-xray/"><img src="assets/cards/rug-xray.png" alt="Rug X-Ray: paste a Solana token address and read its on-chain flags" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/rug-xray/"><b>Rug X-Ray</b></a><br>
       Paste a Solana token address and see who can still print, freeze or take it. Read from the chain, byte by byte.<br>
       <a href="https://beautyofhelin.github.io/rug-xray/">Open it live →</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/satoshi-dossier/"><img src="assets/cards/satoshi-dossier.png" alt="Satoshi Dossier: an open case file with 581 timed public messages, 20 sourced clues and seven names" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/satoshi-dossier/"><b>Satoshi Dossier</b></a><br>
       An open evidence board on who wrote Bitcoin: 581 timed messages, 20 sourced clues and seven names, side by side. No verdict.<br>
       <a href="https://beautyofhelin.github.io/satoshi-dossier/">Open it live →</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://beautyofhelin.github.io/satoshi-2009-lab/"><img src="assets/cards/satoshi-2009-lab.png" alt="Satoshi 2009 Lab: the Genesis block and the 2009 script engine, rebuilt byte by byte" width="100%"></a><br>
-      <a href="https://beautyofhelin.github.io/satoshi-2009-lab/"><b>Satoshi 2009 Lab</b></a><br>
-      Rebuilds Bitcoin 0.1.0's Genesis block byte by byte and steps through the 2009 script engine and August 2010 opcode lock-down.<br>
-      <a href="https://beautyofhelin.github.io/satoshi-2009-lab/">Open it live →</a>
     </td>
   </tr>
 </table>
@@ -77,12 +77,17 @@ Every proposal to change Solana is a star. Tap one to see what it's about.<br>
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://beautyofhelin.github.io/satoshi-2009-lab/"><img src="assets/cards/satoshi-2009-lab.png" alt="Satoshi 2009 Lab: the Genesis block and the 2009 script engine, rebuilt byte by byte" width="100%"></a><br>
+      <a href="https://beautyofhelin.github.io/satoshi-2009-lab/"><b>Satoshi 2009 Lab</b></a><br>
+      Rebuilds Bitcoin 0.1.0's Genesis block byte by byte and steps through the 2009 script engine and August 2010 opcode lock-down.<br>
+      <a href="https://beautyofhelin.github.io/satoshi-2009-lab/">Open it live →</a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/bitcoin-overflow/"><img src="assets/cards/bitcoin-overflow.png" alt="Block 981,459 with ML-DSA-44 signatures spilling into more blocks" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/bitcoin-overflow/"><b>Bitcoin Overflow</b></a><br>
       Take a real Bitcoin block, swap the signatures for post-quantum ones, and watch it spill.<br>
       <a href="https://beautyofhelin.github.io/bitcoin-overflow/">Open it live →</a>
     </td>
-    <td width="50%"></td>
   </tr>
 </table>
 
