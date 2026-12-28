@@ -27,44 +27,44 @@ Every proposal to change Solana is a star. Tap one to see what it's about.<br>
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://beautyofhelin.github.io/help-world-map/"><img src="assets/cards/help-world-map.png" alt="Help Somebody World Map: a world map of 168 countries shaded by how a child's first portfolio compares with local income, beside the Turkey panel and growth curve" width="100%"></a><br>
+      <a href="https://beautyofhelin.github.io/help-world-map/"><b>Help Somebody World Map</b></a><br>
+      Pick a country on the world map and see what a small gift for a child could grow into by age 18 or 25, next to that country's real income per person. A live panel shows the $HELP token on Solana.<br>
+      <a href="https://beautyofhelin.github.io/help-world-map/">Open it live →</a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/solana-trade-replay/"><img src="assets/cards/solana-trade-replay.png" alt="Solana Trade Replay: live WIF swaps replayed on a cinema chart with the on-chain tape, top-10 holders and insider radar" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/solana-trade-replay/"><b>Solana Trade Replay</b></a><br>
       Paste any Solana token address and watch its real recent swaps play back like a live tape, with the top-10 holders and RugCheck insider clusters.<br>
       <a href="https://beautyofhelin.github.io/solana-trade-replay/">Open it live →</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/bitcoin-time-machine/"><img src="assets/cards/bitcoin-time-machine.png" alt="Bitcoin Time Machine: Block #499,774 from December 17, 2017 with its decoded coinbase message, BTC price then and now, and a block anatomy treemap" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/bitcoin-time-machine/"><b>Bitcoin Time Machine</b></a><br>
       Pick your birthday or any date since January 3, 2009. See the real Bitcoin block mined that day, its hidden coinbase message, and what $100 of BTC back then is worth today.<br>
       <a href="https://beautyofhelin.github.io/bitcoin-time-machine/">Open it live →</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/wallet-world/"><img src="assets/cards/wallet-world.png" alt="Wallet World: a 3D naval battle on bright water, with ships, an island fort and the stage HUD" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/wallet-world/"><b>Wallet World</b></a><br>
       A 3D naval battle game built around 12 live-verified Solana whale wallets. Sail through the campaign and fight whale flagships, right in the browser.<br>
       <a href="https://beautyofhelin.github.io/wallet-world/">Open it live →</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/percolator-watch/"><img src="assets/cards/percolator-watch.png" alt="Percolator Watch: live round 17 vault balance, burned upgrade keys and certified hash checks" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/percolator-watch/"><b>Percolator Watch</b></a><br>
       A live, read-only look at Percolator bounty round 17: the USDC vault, the burned upgrade keys, the prize accounts, and what the Lean proofs cover and assume.<br>
       <a href="https://beautyofhelin.github.io/percolator-watch/">Open it live →</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/crypto-graveyard/"><img src="assets/cards/crypto-graveyard.png" alt="Crypto Graveyard: an open archive of dead crypto projects, with headstones for Terra, FTX, OneCoin and Genesis" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/crypto-graveyard/"><b>Crypto Graveyard</b></a><br>
       An open archive of 40 crypto projects that collapsed, went bankrupt or were abandoned, each headstone linked to its sources.<br>
       <a href="https://beautyofhelin.github.io/crypto-graveyard/">Open it live →</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://beautyofhelin.github.io/rug-xray/"><img src="assets/cards/rug-xray.png" alt="Rug X-Ray: paste a Solana token address and read its on-chain flags" width="100%"></a><br>
-      <a href="https://beautyofhelin.github.io/rug-xray/"><b>Rug X-Ray</b></a><br>
-      Paste a Solana token address and see who can still print, freeze or take it. Read from the chain, byte by byte.<br>
-      <a href="https://beautyofhelin.github.io/rug-xray/">Open it live →</a>
     </td>
   </tr>
 </table>
@@ -133,12 +133,17 @@ Every proposal to change Solana is a star. Tap one to see what it's about.<br>
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://beautyofhelin.github.io/rug-xray/"><img src="assets/cards/rug-xray.png" alt="Rug X-Ray: paste a Solana token address and read its on-chain flags" width="100%"></a><br>
+      <a href="https://beautyofhelin.github.io/rug-xray/"><b>Rug X-Ray</b></a><br>
+      Paste a Solana token address and see who can still print, freeze or take it. Read from the chain, byte by byte.<br>
+      <a href="https://beautyofhelin.github.io/rug-xray/">Open it live →</a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/solana-receipts/"><img src="assets/cards/solana-receipts.png" alt="Solana Receipts: slot time, token account deposit and vote share, 24 December 2025 against 24 December 2026" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/solana-receipts/"><b>Solana Receipts</b></a><br>
       The same day on Solana, one year apart. Measured from the chain and printed as a receipt.<br>
       <a href="https://beautyofhelin.github.io/solana-receipts/">Open it live →</a>
     </td>
-    <td width="50%"></td>
   </tr>
 </table>
 
