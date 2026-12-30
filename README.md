@@ -27,6 +27,20 @@ Every proposal to change Solana is a star. Tap one to see what it's about.<br>
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://beautyofhelin.github.io/bitcoin-rulebook/"><img src="assets/cards/bitcoin-rulebook.png" alt="Bitcoin Rulebook: every Bitcoin block since 2009 in a colored chart, grouped by the signaling rules of each upgrade" width="100%"></a><br>
+      <a href="https://beautyofhelin.github.io/bitcoin-rulebook/"><b>Bitcoin Rulebook</b></a><br>
+      See how Bitcoin changes its rules, checked against every block since 2009.<br>
+      <a href="https://beautyofhelin.github.io/bitcoin-rulebook/">Open it live →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://beautyofhelin.github.io/cash-ledger/"><img src="assets/cards/cash-ledger.png" alt="The Cash Ledger: operating cash and capital spending of five tech giants from 2017 to the latest 12 months" width="100%"></a><br>
+      <a href="https://beautyofhelin.github.io/cash-ledger/"><b>The Cash Ledger</b></a><br>
+      See where the cash of 366 large US-listed companies goes, straight from their SEC filings.<br>
+      <a href="https://beautyofhelin.github.io/cash-ledger/">Open it live →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://beautyofhelin.github.io/provenance-lab/"><img src="assets/cards/provenance-lab.png" alt="Provenance Lab: react@19.3.1 traced from its source commit to the downloaded file, with seven verified steps" width="100%"></a><br>
       <a href="https://beautyofhelin.github.io/provenance-lab/"><b>Provenance Lab</b></a><br>
       Type in any npm or PyPI package and see where it was actually built. Your browser checks the proof live, and you can flip one byte to watch it break. It shows origin, not safety.<br>
