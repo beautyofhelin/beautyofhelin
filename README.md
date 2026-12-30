@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-I make crypto make sense.
+Real data you can click through.
 </p>
 
 ## Featured
