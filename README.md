@@ -10,6 +10,10 @@
 Real data you can click through.
 </p>
 
+<p align="center">
+<sub>Questions or ideas: <a href="mailto:beautyofhelin@gmail.com">beautyofhelin@gmail.com</a></sub>
+</p>
+
 ## Featured
 
 <p align="center">
@@ -222,6 +226,5 @@ Every proposal to change Solana is a star. Tap one to see what it's about.<br>
 ---
 
 <p align="center">
-<sub>If you find something useful here, you can support it on Solana:<br><code>MfyJcDhWskpuVrJspTxcodH5EWkie1tqjCgZ3gTaQo9</code></sub><br>
-<sub>Questions or ideas: beautyofhelin@gmail.com</sub>
+<sub>If you find something useful here, you can support it on Solana:<br><code>MfyJcDhWskpuVrJspTxcodH5EWkie1tqjCgZ3gTaQo9</code></sub>
 </p>
